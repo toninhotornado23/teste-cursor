@@ -1,0 +1,15 @@
+2026/03/09-19:15:17.730 89c0 Reusing MANIFEST C:\Projetos\Envio Whatsapp Python\chrome_profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/03/09-19:15:17.735 89c0 Recovering log #35
+2026/03/09-19:15:17.737 89c0 Reusing old log C:\Projetos\Envio Whatsapp Python\chrome_profile\Default\Local Storage\leveldb/000035.log 
+2026/03/09-19:15:37.199 3a80 Level-0 table #38: started
+2026/03/09-19:15:37.204 3a80 Level-0 table #38: 14335 bytes OK
+2026/03/09-19:15:37.206 3a80 Delete type=0 #35
+2026/03/09-19:15:37.207 3a80 Compacting 4@0 + 1@1 files
+2026/03/09-19:15:37.214 3a80 Generated table #39@0: 109 keys, 12839 bytes
+2026/03/09-19:15:37.215 3a80 Compacted 4@0 + 1@1 files => 12839 bytes
+2026/03/09-19:15:37.216 3a80 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/03/09-19:15:37.218 3a80 Delete type=2 #26
+2026/03/09-19:15:37.218 3a80 Delete type=2 #28
+2026/03/09-19:15:37.218 3a80 Delete type=2 #31
+2026/03/09-19:15:37.218 3a80 Delete type=2 #34
+2026/03/09-19:15:37.218 3a80 Delete type=2 #38
